@@ -9,9 +9,18 @@ on:
         description: "Marketing version (e.g. 1.0.1)"
         required: true
       submit_for_review:
-        description: "Automatically submit version to App Store Review"
+        description: "Automatically submit iOS version to App Store Review"
         type: boolean
         default: true
+      android_track:
+        description: "Google Play release track (internal, alpha, beta, production)"
+        type: choice
+        default: internal
+        options:
+          - internal
+          - alpha
+          - beta
+          - production
 
 permissions:
   contents: write
@@ -54,10 +63,12 @@ jobs:
 
       - name: Run iOS unit tests
         run: |
+          SIM_ID=$(xcrun simctl list devices available iPhone -j | python3 -c "import json,sys; d=json.load(sys.stdin)['devices']; sims=[x['udid'] for k,v in sorted(d.items(), reverse=True) if 'iOS' in k for x in v if x.get('isAvailable')]; print(sims[0])")
+          echo "Testing on simulator UDID: $SIM_ID"
           xcodebuild test \
             -project Minkonome.xcodeproj \
             -scheme Minkonome \
-            -destination 'platform=iOS Simulator,name=iPhone 16 Pro' \
+            -destination "platform=iOS Simulator,id=$SIM_ID" \
             CODE_SIGNING_ALLOWED=NO
 
       - name: Archive signed iOS build
@@ -114,8 +125,8 @@ jobs:
         if: always()
         run: rm -rf "$RUNNER_TEMP/asc"
 
-  build-android:
-    name: Test & Build Android Release APK
+  publish-android:
+    name: Test, Build & Publish Android to Google Play
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -127,12 +138,73 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - name: Run Android unit tests and build APK
-        working-directory: android
-        run: ./gradlew :app:testDebugUnitTest :app:assembleRelease --no-daemon
+      - name: Determine Android version and versionCode
+        id: meta
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            RAW_VERSION="${{ inputs.version }}"
+            TRACK="${{ inputs.android_track }}"
+          else
+            RAW_VERSION="${{ github.event.release.tag_name }}"
+            TRACK="${{ vars.GOOGLE_PLAY_TRACK || 'internal' }}"
+          fi
+          VERSION="${RAW_VERSION#v}"
+          VERSION_CODE="$(($(date -u +%s) - 1700000000))"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "version_code=$VERSION_CODE" >> "$GITHUB_OUTPUT"
+          echo "track=$TRACK" >> "$GITHUB_OUTPUT"
+          echo "Building Android Minkonome $VERSION (versionCode=$VERSION_CODE, track=$TRACK)"
 
-      - name: Upload Android APK artifact
+      - name: Decode Android upload keystore (if configured)
+        id: signing
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ]; then
+            printf "%s" "$KEYSTORE_B64" | base64 --decode > "$RUNNER_TEMP/minkonome-upload.jks"
+            chmod 600 "$RUNNER_TEMP/minkonome-upload.jks"
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+            echo "keystore_path=$RUNNER_TEMP/minkonome-upload.jks" >> "$GITHUB_OUTPUT"
+          else
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "ANDROID_KEYSTORE_BASE64 not set; building unsigned release artifacts."
+          fi
+
+      - name: Run Android unit tests and build release AAB and APK
+        working-directory: android
+        env:
+          MINKONOME_VERSION_NAME: ${{ steps.meta.outputs.version }}
+          MINKONOME_VERSION_CODE: ${{ steps.meta.outputs.version_code }}
+          ANDROID_KEYSTORE_PATH: ${{ steps.signing.outputs.keystore_path }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: ./gradlew :app:testDebugUnitTest :app:bundleRelease :app:assembleRelease --no-daemon
+
+      - name: Upload Android AAB and APK artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: minkonome-android-apk
-          path: android/app/build/outputs/apk/release/*.apk
+          name: minkonome-android-release
+          path: |
+            android/app/build/outputs/bundle/release/*.aab
+            android/app/build/outputs/apk/release/*.apk
+
+      - name: Publish signed AAB to Google Play (if configured)
+        if: steps.signing.outputs.signed == 'true'
+        env:
+          GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
+          RELEASE_NOTES: ${{ github.event.release.body }}
+        run: |
+          if [ -z "$GOOGLE_PLAY_SERVICE_ACCOUNT_JSON" ]; then
+            echo "GOOGLE_PLAY_SERVICE_ACCOUNT_JSON not set; skipping Google Play upload."
+            exit 0
+          fi
+          python3 scripts/play_publish.py \
+            --aab android/app/build/outputs/bundle/release/app-release.aab \
+            --track "${{ steps.meta.outputs.track }}" \
+            --release-name "${{ steps.meta.outputs.version }}" \
+            --whats-new "${RELEASE_NOTES:-Bug fixes and improvements.}"
+
+      - name: Clean up temporary keystore
+        if: always()
+        run: rm -f "$RUNNER_TEMP/minkonome-upload.jks"
