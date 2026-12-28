@@ -330,31 +330,47 @@ def wait_and_attach_build(client: AscClient, app_id: str, version_id: str, build
 
 
 def submit_version_for_review(client: AscClient, app_id: str, version_id: str) -> None:
-    submission = client.request(
-        "POST",
-        "/v1/reviewSubmissions",
-        {
-            "data": {
-                "type": "reviewSubmissions",
-                "attributes": {"platform": "IOS"},
-                "relationships": {"app": {"data": {"type": "apps", "id": app_id}}},
-            }
-        },
-    )["data"]
-    sub_id = submission["id"]
-    client.request(
-        "POST",
-        "/v1/reviewSubmissionItems",
-        {
-            "data": {
-                "type": "reviewSubmissionItems",
-                "relationships": {
-                    "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub_id}},
-                    "appStoreVersion": {"data": {"type": "appStoreVersions", "id": version_id}},
-                },
-            }
-        },
+    subs = client.request("GET", f"/v1/apps/{app_id}/reviewSubmissions?filter[platform]=IOS").get("data", [])
+    existing = next(
+        (s for s in subs if s["attributes"].get("state") in {"READY_FOR_REVIEW", "UNRESOLVED_ISSUES"}),
+        None,
     )
+    if existing:
+        sub_id = existing["id"]
+        items = client.request("GET", f"/v1/reviewSubmissions/{sub_id}/items").get("data", [])
+        already_attached = any(
+            it.get("relationships", {}).get("appStoreVersion", {}).get("data", {}).get("id") == version_id
+            for it in items
+        )
+    else:
+        created = client.request(
+            "POST",
+            "/v1/reviewSubmissions",
+            {
+                "data": {
+                    "type": "reviewSubmissions",
+                    "attributes": {"platform": "IOS"},
+                    "relationships": {"app": {"data": {"type": "apps", "id": app_id}}},
+                }
+            },
+        )["data"]
+        sub_id = created["id"]
+        already_attached = False
+
+    if not already_attached:
+        client.request(
+            "POST",
+            "/v1/reviewSubmissionItems",
+            {
+                "data": {
+                    "type": "reviewSubmissionItems",
+                    "relationships": {
+                        "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sub_id}},
+                        "appStoreVersion": {"data": {"type": "appStoreVersions", "id": version_id}},
+                    },
+                }
+            },
+        )
     client.request(
         "PATCH",
         f"/v1/reviewSubmissions/{sub_id}",
