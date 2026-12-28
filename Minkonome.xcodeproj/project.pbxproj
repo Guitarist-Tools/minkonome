@@ -1,0 +1,845 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07606A674BDCE4E8098EF70B /* TimeSignature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 686B2FEAC0E91C73E07176DA /* TimeSignature.swift */; };
+		0A457A1DF1D4DCD77208F126 /* AccentColorToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECF3E43F2BA24B7D51CBD774 /* AccentColorToken.swift */; };
+		1E84F3CC05EB16BD2B63D9CD /* MiniAccentBarsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D05BDEFFC40C85F8323E59C6 /* MiniAccentBarsView.swift */; };
+		20005712E03ED1C4B73A0F19 /* MetronomePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FC4193E5D6C6A53E5716961 /* MetronomePreset.swift */; };
+		2686BEDFA9CCBB0DD780AD57 /* SettingsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252DD610108E96751366C4FB /* SettingsSheetView.swift */; };
+		2AF343988F35C4B4692C4EB9 /* PracticeStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A37DE8B68FE6A83CE2F1103 /* PracticeStats.swift */; };
+		2E62751243525068E9C4497B /* MiniAccentBarsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D05BDEFFC40C85F8323E59C6 /* MiniAccentBarsView.swift */; };
+		2ED900F72EF4901606BD7227 /* MinkonomeWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 029E12FC150BC84351974D83 /* MinkonomeWidgetsBundle.swift */; };
+		336587B695132419AE77CB15 /* WeeklyPracticeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F63DAE6A0974AB2F59429B8 /* WeeklyPracticeWidget.swift */; };
+		3BB0BC6916D22C2ED16F23EB /* SubdivisionGlyphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15D0C2DDB3A7B955F9FACA5 /* SubdivisionGlyphView.swift */; };
+		3BBA4214442F7CBB4971C4C5 /* PracticeActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85CBAA9655EF22BCEDCD1E80 /* PracticeActivityAttributes.swift */; };
+		3F29CD407E9074FE7D8DE13B /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AD0A9FC5BE4EB76D6AC4AE6 /* LiveActivityController.swift */; };
+		41EBCE3F3CCB2397D628D703 /* MetronomeSchedulerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D1DE39CCCE85753F7E90785 /* MetronomeSchedulerTests.swift */; };
+		488099F7D933A2A66B1D12D9 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48868C2D5B956F94CE887F91 /* RootView.swift */; };
+		4C7AE1CFCFADB9D0CCAA3940 /* AccentLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF4EBB13DCA47867039DF77 /* AccentLevel.swift */; };
+		4F2BC4FB9D1A0F625A9BA00D /* AppAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACA78BF26D040B074DA51A9D /* AppAppearance.swift */; };
+		568492756601861F8BB8A6B5 /* PresetsDrawerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 782E91B1C88DC158668869F4 /* PresetsDrawerView.swift */; };
+		56C79432078023529797A987 /* RhythmSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5726AE901E1A9BD5696423CF /* RhythmSheetView.swift */; };
+		577C040CE6F92AC417F485F9 /* AccentStyleConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B0C29BBD5781F4D712B9AC2 /* AccentStyleConfig.swift */; };
+		6077285B10F68E9217A205B2 /* QuickStartWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D4A4967C07986F4E44AC2B3 /* QuickStartWidget.swift */; };
+		633AD0D67F956C1A084644B5 /* PracticeStatsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8CF007A60B55AB82BEEA504 /* PracticeStatsTests.swift */; };
+		64962830DE2B019003C0AB90 /* PersistenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D7AF1840E49C4B5B5752C9D /* PersistenceStore.swift */; };
+		6FD8D49A00F384069155983D /* AccentColorToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECF3E43F2BA24B7D51CBD774 /* AccentColorToken.swift */; };
+		73B101DAB450FBCF958F5D7B /* SoundPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E9D45F5F685B13737AAC23D /* SoundPreset.swift */; };
+		784A9ABF4A0DD01077CAC030 /* AccentsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CC0A89D28B249534F0B0E44 /* AccentsSheetView.swift */; };
+		78601FDFB1DF0DA43650AF18 /* PracticeSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB0D230724339F6BFF62DC4F /* PracticeSheetView.swift */; };
+		7A7051E9FEAD4C45C1D25F8A /* MetronomeScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 055AA88FB2B48A211A14E74B /* MetronomeScheduler.swift */; };
+		7B83550301F2D28EAF0A36AA /* TimeSignatureGlyphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9D21FDA3AB1B75127797DC5 /* TimeSignatureGlyphView.swift */; };
+		7DF13F218CDEB751C93623F4 /* Subdivision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BD19D1169DD7CD4C40A79FF /* Subdivision.swift */; };
+		7E3AB71692C8D703E3707EED /* MainMetronomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 678D16348C87725AF8DCB5EF /* MainMetronomeView.swift */; };
+		7EA9642C1EEDF2BEE81A156B /* SubdivisionGlyphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15D0C2DDB3A7B955F9FACA5 /* SubdivisionGlyphView.swift */; };
+		8132AA6621A9747E95C73790 /* Subdivision.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BD19D1169DD7CD4C40A79FF /* Subdivision.swift */; };
+		83B685F70730FCB2E04A0813 /* BrandMarkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A0D71F1C09788467833AC9 /* BrandMarkView.swift */; };
+		8A81C98884F22D53DBC25003 /* TimeSignature.swift in Sources */ = {isa = PBXBuildFile; fileRef = 686B2FEAC0E91C73E07176DA /* TimeSignature.swift */; };
+		8FA9DF22E87F030A98DE6CF8 /* ClickSoundSynthesizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9580E3076F3BB425EAA8E1AB /* ClickSoundSynthesizer.swift */; };
+		912BC66F42A4DC5E9AA95228 /* PracticeTimerConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5FB1F4FF18E9C76A76124A1 /* PracticeTimerConfig.swift */; };
+		9860F619CD29566839D03A24 /* TopStatusBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B811AE9C6BCA49DFABCDC1 /* TopStatusBarView.swift */; };
+		993955340F076F792272B6E3 /* MinkonomeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFAABCB374497726E7890AEF /* MinkonomeApp.swift */; };
+		99707F3D6DE0B8ABDD870CE4 /* FocusModeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 308B523C4426D41437041692 /* FocusModeView.swift */; };
+		9C39AFFC88CE634EE9BB7A6E /* PendulumPulseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B1B74010997A84929CD3DB5 /* PendulumPulseView.swift */; };
+		9CF9108B134742DA300245C0 /* MetronomePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FC4193E5D6C6A53E5716961 /* MetronomePreset.swift */; };
+		9DAE5F4B3B534951EA8348D9 /* SharedWidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A651C0A80EE2DAEF688E5C88 /* SharedWidgetSnapshot.swift */; };
+		A776DFCF3366273C2867A74A /* MinkonomePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 444C590383937947EF66FDDC /* MinkonomePalette.swift */; };
+		AE5CD36AE056AE744ED42FF0 /* PracticeActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85CBAA9655EF22BCEDCD1E80 /* PracticeActivityAttributes.swift */; };
+		B5CE52EB6F6C07A1CD10A11D /* PresetsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B4CB6BB5E47BC0C90A7CAE /* PresetsWidget.swift */; };
+		BE94120C89B94203769057DF /* TapTempoCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95A6FEEA2A1F6A8EDFCA4FAF /* TapTempoCalculator.swift */; };
+		BF6F7023FEECD3F1254BC0F1 /* ClickSoundSynthesizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5526E03BA2E35F40713AD824 /* ClickSoundSynthesizerTests.swift */; };
+		C0F1DF9A77FE76D0B57C4E6E /* BrandMarkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A0D71F1C09788467833AC9 /* BrandMarkView.swift */; };
+		C295B1D28275CE783ED703BD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B90BC4DD850FD0990A181874 /* Assets.xcassets */; };
+		C97842F4A1D123D5C8ED6090 /* BeatBarsRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3C8502CC1960D3D8E0F41A /* BeatBarsRowView.swift */; };
+		CC36FE95F2BFECD5EE30F9C9 /* SavePresetSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7944742CF9AE8EF0AFA72940 /* SavePresetSheetView.swift */; };
+		CD9DCC94BF0466AA9B7CF8E1 /* HalftoneMatrixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA3447158777EC79B6D1CE22 /* HalftoneMatrixView.swift */; };
+		CFE2044D7577D2604C83ED5E /* HapticsFeedback.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7A3275BDE2D486400B1DA7 /* HapticsFeedback.swift */; };
+		D170AB1946043D083C64D220 /* MinkonomeWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = AF8B24B78D8B306120A8272D /* MinkonomeWidgets.appex */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		D357682D0CCD0F1FF7990711 /* PracticeStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A37DE8B68FE6A83CE2F1103 /* PracticeStats.swift */; };
+		D4CA4E779834AF5C58A9B1AD /* TapTempoCalculatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEC9F3BE8E4A3151E9679FE6 /* TapTempoCalculatorTests.swift */; };
+		D7B4301C65997BBADF31F784 /* SharedWidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A651C0A80EE2DAEF688E5C88 /* SharedWidgetSnapshot.swift */; };
+		DE972B9AFD2F15524A841684 /* TempoControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B8BFE391BDC91538A9DD9A7 /* TempoControlView.swift */; };
+		E21B01E648C0D8955183F90D /* HalftoneMatrixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA3447158777EC79B6D1CE22 /* HalftoneMatrixView.swift */; };
+		E875720D1A2DEE17D586A5D9 /* AccentLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABF4EBB13DCA47867039DF77 /* AccentLevel.swift */; };
+		E8DC13AEBF32F50F39364F41 /* HalftoneStartButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF49B9A6926C26EAAFF57BEF /* HalftoneStartButtonView.swift */; };
+		F18B0790DCD9306295B4CEE3 /* MetronomeAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B38E437E939E8499D050EFB6 /* MetronomeAudioEngine.swift */; };
+		FA08D5518B6F1CE348599C41 /* PracticeLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A55342C9B629F77FCC99C1 /* PracticeLiveActivity.swift */; };
+		FF4DE12CE0E50A12F7215154 /* MetronomeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CD6888DB9C0DC142FFC830 /* MetronomeStore.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		84AE228C791F060825A7011D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8313A65B068D93AC02CEA6FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 877056F36588FEFEEC9DAA76;
+			remoteInfo = MinkonomeWidgets;
+		};
+		A64C4D53F047FD8242825DA5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8313A65B068D93AC02CEA6FA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB4DF406E94DE5527D08D85D;
+			remoteInfo = Minkonome;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1BE151202647D294BCC7A484 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D170AB1946043D083C64D220 /* MinkonomeWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		029E12FC150BC84351974D83 /* MinkonomeWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinkonomeWidgetsBundle.swift; sourceTree = "<group>"; };
+		055AA88FB2B48A211A14E74B /* MetronomeScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeScheduler.swift; sourceTree = "<group>"; };
+		0B0C29BBD5781F4D712B9AC2 /* AccentStyleConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccentStyleConfig.swift; sourceTree = "<group>"; };
+		0B8BFE391BDC91538A9DD9A7 /* TempoControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempoControlView.swift; sourceTree = "<group>"; };
+		1CC0A89D28B249534F0B0E44 /* AccentsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccentsSheetView.swift; sourceTree = "<group>"; };
+		252DD610108E96751366C4FB /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheetView.swift; sourceTree = "<group>"; };
+		26A0D71F1C09788467833AC9 /* BrandMarkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandMarkView.swift; sourceTree = "<group>"; };
+		2BD19D1169DD7CD4C40A79FF /* Subdivision.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Subdivision.swift; sourceTree = "<group>"; };
+		2D7AF1840E49C4B5B5752C9D /* PersistenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceStore.swift; sourceTree = "<group>"; };
+		2E9D45F5F685B13737AAC23D /* SoundPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundPreset.swift; sourceTree = "<group>"; };
+		2FC4193E5D6C6A53E5716961 /* MetronomePreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomePreset.swift; sourceTree = "<group>"; };
+		308B523C4426D41437041692 /* FocusModeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusModeView.swift; sourceTree = "<group>"; };
+		32A55342C9B629F77FCC99C1 /* PracticeLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeLiveActivity.swift; sourceTree = "<group>"; };
+		3A37DE8B68FE6A83CE2F1103 /* PracticeStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeStats.swift; sourceTree = "<group>"; };
+		3D1DE39CCCE85753F7E90785 /* MetronomeSchedulerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeSchedulerTests.swift; sourceTree = "<group>"; };
+		40CD6888DB9C0DC142FFC830 /* MetronomeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeStore.swift; sourceTree = "<group>"; };
+		43E057F00F85C7FBC92EA00A /* MinkonomeTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MinkonomeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		444C590383937947EF66FDDC /* MinkonomePalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinkonomePalette.swift; sourceTree = "<group>"; };
+		48868C2D5B956F94CE887F91 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		4A3C8502CC1960D3D8E0F41A /* BeatBarsRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeatBarsRowView.swift; sourceTree = "<group>"; };
+		5526E03BA2E35F40713AD824 /* ClickSoundSynthesizerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickSoundSynthesizerTests.swift; sourceTree = "<group>"; };
+		5726AE901E1A9BD5696423CF /* RhythmSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RhythmSheetView.swift; sourceTree = "<group>"; };
+		5F63DAE6A0974AB2F59429B8 /* WeeklyPracticeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyPracticeWidget.swift; sourceTree = "<group>"; };
+		678D16348C87725AF8DCB5EF /* MainMetronomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMetronomeView.swift; sourceTree = "<group>"; };
+		686B2FEAC0E91C73E07176DA /* TimeSignature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeSignature.swift; sourceTree = "<group>"; };
+		6B1B74010997A84929CD3DB5 /* PendulumPulseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PendulumPulseView.swift; sourceTree = "<group>"; };
+		782E91B1C88DC158668869F4 /* PresetsDrawerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetsDrawerView.swift; sourceTree = "<group>"; };
+		7944742CF9AE8EF0AFA72940 /* SavePresetSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavePresetSheetView.swift; sourceTree = "<group>"; };
+		7D4A4967C07986F4E44AC2B3 /* QuickStartWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStartWidget.swift; sourceTree = "<group>"; };
+		85CBAA9655EF22BCEDCD1E80 /* PracticeActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeActivityAttributes.swift; sourceTree = "<group>"; };
+		9580E3076F3BB425EAA8E1AB /* ClickSoundSynthesizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickSoundSynthesizer.swift; sourceTree = "<group>"; };
+		95A6FEEA2A1F6A8EDFCA4FAF /* TapTempoCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapTempoCalculator.swift; sourceTree = "<group>"; };
+		95B811AE9C6BCA49DFABCDC1 /* TopStatusBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopStatusBarView.swift; sourceTree = "<group>"; };
+		9AD0A9FC5BE4EB76D6AC4AE6 /* LiveActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityController.swift; sourceTree = "<group>"; };
+		A651C0A80EE2DAEF688E5C88 /* SharedWidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedWidgetSnapshot.swift; sourceTree = "<group>"; };
+		A7B4CB6BB5E47BC0C90A7CAE /* PresetsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetsWidget.swift; sourceTree = "<group>"; };
+		ABF4EBB13DCA47867039DF77 /* AccentLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccentLevel.swift; sourceTree = "<group>"; };
+		ACA78BF26D040B074DA51A9D /* AppAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppAppearance.swift; sourceTree = "<group>"; };
+		AF8B24B78D8B306120A8272D /* MinkonomeWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MinkonomeWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B38E437E939E8499D050EFB6 /* MetronomeAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetronomeAudioEngine.swift; sourceTree = "<group>"; };
+		B90BC4DD850FD0990A181874 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C5FB1F4FF18E9C76A76124A1 /* PracticeTimerConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeTimerConfig.swift; sourceTree = "<group>"; };
+		C93FE2F8881DF5BE2B2F7E90 /* Minkonome.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Minkonome.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA3447158777EC79B6D1CE22 /* HalftoneMatrixView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HalftoneMatrixView.swift; sourceTree = "<group>"; };
+		CA7A3275BDE2D486400B1DA7 /* HapticsFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsFeedback.swift; sourceTree = "<group>"; };
+		D05BDEFFC40C85F8323E59C6 /* MiniAccentBarsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniAccentBarsView.swift; sourceTree = "<group>"; };
+		DF49B9A6926C26EAAFF57BEF /* HalftoneStartButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HalftoneStartButtonView.swift; sourceTree = "<group>"; };
+		E8CF007A60B55AB82BEEA504 /* PracticeStatsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeStatsTests.swift; sourceTree = "<group>"; };
+		E9D21FDA3AB1B75127797DC5 /* TimeSignatureGlyphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeSignatureGlyphView.swift; sourceTree = "<group>"; };
+		EB0D230724339F6BFF62DC4F /* PracticeSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSheetView.swift; sourceTree = "<group>"; };
+		ECF3E43F2BA24B7D51CBD774 /* AccentColorToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccentColorToken.swift; sourceTree = "<group>"; };
+		EEC9F3BE8E4A3151E9679FE6 /* TapTempoCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapTempoCalculatorTests.swift; sourceTree = "<group>"; };
+		EFAABCB374497726E7890AEF /* MinkonomeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinkonomeApp.swift; sourceTree = "<group>"; };
+		F15D0C2DDB3A7B955F9FACA5 /* SubdivisionGlyphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubdivisionGlyphView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		061DF68A5DB3C8D752D536A7 /* MinkonomeTests */ = {
+			isa = PBXGroup;
+			children = (
+				5526E03BA2E35F40713AD824 /* ClickSoundSynthesizerTests.swift */,
+				3D1DE39CCCE85753F7E90785 /* MetronomeSchedulerTests.swift */,
+				E8CF007A60B55AB82BEEA504 /* PracticeStatsTests.swift */,
+				EEC9F3BE8E4A3151E9679FE6 /* TapTempoCalculatorTests.swift */,
+			);
+			path = MinkonomeTests;
+			sourceTree = "<group>";
+		};
+		260F23A45104E3D60C502696 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B90BC4DD850FD0990A181874 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		374CC8178F60C1C10A3DA003 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				EFAABCB374497726E7890AEF /* MinkonomeApp.swift */,
+				48868C2D5B956F94CE887F91 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3C595020CB933317B9E32C36 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				4A3C8502CC1960D3D8E0F41A /* BeatBarsRowView.swift */,
+				DF49B9A6926C26EAAFF57BEF /* HalftoneStartButtonView.swift */,
+				678D16348C87725AF8DCB5EF /* MainMetronomeView.swift */,
+				782E91B1C88DC158668869F4 /* PresetsDrawerView.swift */,
+				0B8BFE391BDC91538A9DD9A7 /* TempoControlView.swift */,
+				95B811AE9C6BCA49DFABCDC1 /* TopStatusBarView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		4217E6B67BC3F563441174A3 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				85CBAA9655EF22BCEDCD1E80 /* PracticeActivityAttributes.swift */,
+				A651C0A80EE2DAEF688E5C88 /* SharedWidgetSnapshot.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		58FFA1D0E98B04355835FBF5 = {
+			isa = PBXGroup;
+			children = (
+				DD177ECAAB807AD583F1ED8E /* Minkonome */,
+				061DF68A5DB3C8D752D536A7 /* MinkonomeTests */,
+				DC7869729A00C35BB9C510A3 /* MinkonomeWidgets */,
+				6009CF58B66E065FB5E799F4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5B9576F95C50BE2445224703 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				9580E3076F3BB425EAA8E1AB /* ClickSoundSynthesizer.swift */,
+				B38E437E939E8499D050EFB6 /* MetronomeAudioEngine.swift */,
+				055AA88FB2B48A211A14E74B /* MetronomeScheduler.swift */,
+				95A6FEEA2A1F6A8EDFCA4FAF /* TapTempoCalculator.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		5E4D229F33740F93DE6D72C1 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				26A0D71F1C09788467833AC9 /* BrandMarkView.swift */,
+				CA3447158777EC79B6D1CE22 /* HalftoneMatrixView.swift */,
+				D05BDEFFC40C85F8323E59C6 /* MiniAccentBarsView.swift */,
+				F15D0C2DDB3A7B955F9FACA5 /* SubdivisionGlyphView.swift */,
+				E9D21FDA3AB1B75127797DC5 /* TimeSignatureGlyphView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6009CF58B66E065FB5E799F4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C93FE2F8881DF5BE2B2F7E90 /* Minkonome.app */,
+				43E057F00F85C7FBC92EA00A /* MinkonomeTests.xctest */,
+				AF8B24B78D8B306120A8272D /* MinkonomeWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7B6E09479F51978802AA0F70 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				9AD0A9FC5BE4EB76D6AC4AE6 /* LiveActivityController.swift */,
+				40CD6888DB9C0DC142FFC830 /* MetronomeStore.swift */,
+				2D7AF1840E49C4B5B5752C9D /* PersistenceStore.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		9AC1F8A28F2357E47BB29C1C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				ECF3E43F2BA24B7D51CBD774 /* AccentColorToken.swift */,
+				ABF4EBB13DCA47867039DF77 /* AccentLevel.swift */,
+				0B0C29BBD5781F4D712B9AC2 /* AccentStyleConfig.swift */,
+				ACA78BF26D040B074DA51A9D /* AppAppearance.swift */,
+				2FC4193E5D6C6A53E5716961 /* MetronomePreset.swift */,
+				3A37DE8B68FE6A83CE2F1103 /* PracticeStats.swift */,
+				C5FB1F4FF18E9C76A76124A1 /* PracticeTimerConfig.swift */,
+				2E9D45F5F685B13737AAC23D /* SoundPreset.swift */,
+				2BD19D1169DD7CD4C40A79FF /* Subdivision.swift */,
+				686B2FEAC0E91C73E07176DA /* TimeSignature.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9CF1367E60FCDA672F0907DD /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				CA7A3275BDE2D486400B1DA7 /* HapticsFeedback.swift */,
+				444C590383937947EF66FDDC /* MinkonomePalette.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		AB19F48992BF4D62A013EC58 /* Focus */ = {
+			isa = PBXGroup;
+			children = (
+				308B523C4426D41437041692 /* FocusModeView.swift */,
+				6B1B74010997A84929CD3DB5 /* PendulumPulseView.swift */,
+			);
+			path = Focus;
+			sourceTree = "<group>";
+		};
+		B7649E738138FBF3EEF34F03 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5E4D229F33740F93DE6D72C1 /* Components */,
+				AB19F48992BF4D62A013EC58 /* Focus */,
+				3C595020CB933317B9E32C36 /* Main */,
+				C9CF76BF5E2FBA9BE0A15A9D /* Sheets */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		C9CF76BF5E2FBA9BE0A15A9D /* Sheets */ = {
+			isa = PBXGroup;
+			children = (
+				1CC0A89D28B249534F0B0E44 /* AccentsSheetView.swift */,
+				EB0D230724339F6BFF62DC4F /* PracticeSheetView.swift */,
+				5726AE901E1A9BD5696423CF /* RhythmSheetView.swift */,
+				7944742CF9AE8EF0AFA72940 /* SavePresetSheetView.swift */,
+				252DD610108E96751366C4FB /* SettingsSheetView.swift */,
+			);
+			path = Sheets;
+			sourceTree = "<group>";
+		};
+		DC7869729A00C35BB9C510A3 /* MinkonomeWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				029E12FC150BC84351974D83 /* MinkonomeWidgetsBundle.swift */,
+				32A55342C9B629F77FCC99C1 /* PracticeLiveActivity.swift */,
+				A7B4CB6BB5E47BC0C90A7CAE /* PresetsWidget.swift */,
+				7D4A4967C07986F4E44AC2B3 /* QuickStartWidget.swift */,
+				5F63DAE6A0974AB2F59429B8 /* WeeklyPracticeWidget.swift */,
+			);
+			path = MinkonomeWidgets;
+			sourceTree = "<group>";
+		};
+		DD177ECAAB807AD583F1ED8E /* Minkonome */ = {
+			isa = PBXGroup;
+			children = (
+				374CC8178F60C1C10A3DA003 /* App */,
+				5B9576F95C50BE2445224703 /* Audio */,
+				9AC1F8A28F2357E47BB29C1C /* Models */,
+				260F23A45104E3D60C502696 /* Resources */,
+				4217E6B67BC3F563441174A3 /* Shared */,
+				7B6E09479F51978802AA0F70 /* State */,
+				9CF1367E60FCDA672F0907DD /* Theme */,
+				B7649E738138FBF3EEF34F03 /* Views */,
+			);
+			path = Minkonome;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		877056F36588FEFEEC9DAA76 /* MinkonomeWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43D18214BB7DF73A97EB6CE7 /* Build configuration list for PBXNativeTarget "MinkonomeWidgets" */;
+			buildPhases = (
+				7DC957A5345D271C849302E5 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MinkonomeWidgets;
+			packageProductDependencies = (
+			);
+			productName = MinkonomeWidgets;
+			productReference = AF8B24B78D8B306120A8272D /* MinkonomeWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		8EC7911FF145ED11E0D424F4 /* MinkonomeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C791C29D554D71974FF5B64B /* Build configuration list for PBXNativeTarget "MinkonomeTests" */;
+			buildPhases = (
+				57A864E448E2F30EF76C119F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4EDFBF03F535ACC7D5942A42 /* PBXTargetDependency */,
+			);
+			name = MinkonomeTests;
+			packageProductDependencies = (
+			);
+			productName = MinkonomeTests;
+			productReference = 43E057F00F85C7FBC92EA00A /* MinkonomeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BB4DF406E94DE5527D08D85D /* Minkonome */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44D93A352A211526A0A06C67 /* Build configuration list for PBXNativeTarget "Minkonome" */;
+			buildPhases = (
+				FE19BD718FDC4FCF9716FFCA /* Sources */,
+				69C3C0F2F2BC7F5A703DE6B9 /* Resources */,
+				1BE151202647D294BCC7A484 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3F591E796F2AEB9AD9682E3C /* PBXTargetDependency */,
+			);
+			name = Minkonome;
+			packageProductDependencies = (
+			);
+			productName = Minkonome;
+			productReference = C93FE2F8881DF5BE2B2F7E90 /* Minkonome.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8313A65B068D93AC02CEA6FA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					877056F36588FEFEEC9DAA76 = {
+						DevelopmentTeam = MHP2Y4R2F9;
+						ProvisioningStyle = Automatic;
+					};
+					8EC7911FF145ED11E0D424F4 = {
+						DevelopmentTeam = MHP2Y4R2F9;
+						ProvisioningStyle = Automatic;
+					};
+					BB4DF406E94DE5527D08D85D = {
+						DevelopmentTeam = MHP2Y4R2F9;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9409CB7D745E57EA137B8CE8 /* Build configuration list for PBXProject "Minkonome" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 58FFA1D0E98B04355835FBF5;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6009CF58B66E065FB5E799F4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BB4DF406E94DE5527D08D85D /* Minkonome */,
+				877056F36588FEFEEC9DAA76 /* MinkonomeWidgets */,
+				8EC7911FF145ED11E0D424F4 /* MinkonomeTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		69C3C0F2F2BC7F5A703DE6B9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C295B1D28275CE783ED703BD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57A864E448E2F30EF76C119F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF6F7023FEECD3F1254BC0F1 /* ClickSoundSynthesizerTests.swift in Sources */,
+				41EBCE3F3CCB2397D628D703 /* MetronomeSchedulerTests.swift in Sources */,
+				633AD0D67F956C1A084644B5 /* PracticeStatsTests.swift in Sources */,
+				D4CA4E779834AF5C58A9B1AD /* TapTempoCalculatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7DC957A5345D271C849302E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6FD8D49A00F384069155983D /* AccentColorToken.swift in Sources */,
+				4C7AE1CFCFADB9D0CCAA3940 /* AccentLevel.swift in Sources */,
+				83B685F70730FCB2E04A0813 /* BrandMarkView.swift in Sources */,
+				E21B01E648C0D8955183F90D /* HalftoneMatrixView.swift in Sources */,
+				9CF9108B134742DA300245C0 /* MetronomePreset.swift in Sources */,
+				1E84F3CC05EB16BD2B63D9CD /* MiniAccentBarsView.swift in Sources */,
+				2ED900F72EF4901606BD7227 /* MinkonomeWidgetsBundle.swift in Sources */,
+				AE5CD36AE056AE744ED42FF0 /* PracticeActivityAttributes.swift in Sources */,
+				FA08D5518B6F1CE348599C41 /* PracticeLiveActivity.swift in Sources */,
+				2AF343988F35C4B4692C4EB9 /* PracticeStats.swift in Sources */,
+				B5CE52EB6F6C07A1CD10A11D /* PresetsWidget.swift in Sources */,
+				6077285B10F68E9217A205B2 /* QuickStartWidget.swift in Sources */,
+				9DAE5F4B3B534951EA8348D9 /* SharedWidgetSnapshot.swift in Sources */,
+				8132AA6621A9747E95C73790 /* Subdivision.swift in Sources */,
+				3BB0BC6916D22C2ED16F23EB /* SubdivisionGlyphView.swift in Sources */,
+				07606A674BDCE4E8098EF70B /* TimeSignature.swift in Sources */,
+				336587B695132419AE77CB15 /* WeeklyPracticeWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE19BD718FDC4FCF9716FFCA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A457A1DF1D4DCD77208F126 /* AccentColorToken.swift in Sources */,
+				E875720D1A2DEE17D586A5D9 /* AccentLevel.swift in Sources */,
+				577C040CE6F92AC417F485F9 /* AccentStyleConfig.swift in Sources */,
+				784A9ABF4A0DD01077CAC030 /* AccentsSheetView.swift in Sources */,
+				4F2BC4FB9D1A0F625A9BA00D /* AppAppearance.swift in Sources */,
+				C97842F4A1D123D5C8ED6090 /* BeatBarsRowView.swift in Sources */,
+				C0F1DF9A77FE76D0B57C4E6E /* BrandMarkView.swift in Sources */,
+				8FA9DF22E87F030A98DE6CF8 /* ClickSoundSynthesizer.swift in Sources */,
+				99707F3D6DE0B8ABDD870CE4 /* FocusModeView.swift in Sources */,
+				CD9DCC94BF0466AA9B7CF8E1 /* HalftoneMatrixView.swift in Sources */,
+				E8DC13AEBF32F50F39364F41 /* HalftoneStartButtonView.swift in Sources */,
+				CFE2044D7577D2604C83ED5E /* HapticsFeedback.swift in Sources */,
+				3F29CD407E9074FE7D8DE13B /* LiveActivityController.swift in Sources */,
+				7E3AB71692C8D703E3707EED /* MainMetronomeView.swift in Sources */,
+				F18B0790DCD9306295B4CEE3 /* MetronomeAudioEngine.swift in Sources */,
+				20005712E03ED1C4B73A0F19 /* MetronomePreset.swift in Sources */,
+				7A7051E9FEAD4C45C1D25F8A /* MetronomeScheduler.swift in Sources */,
+				FF4DE12CE0E50A12F7215154 /* MetronomeStore.swift in Sources */,
+				2E62751243525068E9C4497B /* MiniAccentBarsView.swift in Sources */,
+				993955340F076F792272B6E3 /* MinkonomeApp.swift in Sources */,
+				A776DFCF3366273C2867A74A /* MinkonomePalette.swift in Sources */,
+				9C39AFFC88CE634EE9BB7A6E /* PendulumPulseView.swift in Sources */,
+				64962830DE2B019003C0AB90 /* PersistenceStore.swift in Sources */,
+				3BBA4214442F7CBB4971C4C5 /* PracticeActivityAttributes.swift in Sources */,
+				78601FDFB1DF0DA43650AF18 /* PracticeSheetView.swift in Sources */,
+				D357682D0CCD0F1FF7990711 /* PracticeStats.swift in Sources */,
+				912BC66F42A4DC5E9AA95228 /* PracticeTimerConfig.swift in Sources */,
+				568492756601861F8BB8A6B5 /* PresetsDrawerView.swift in Sources */,
+				56C79432078023529797A987 /* RhythmSheetView.swift in Sources */,
+				488099F7D933A2A66B1D12D9 /* RootView.swift in Sources */,
+				CC36FE95F2BFECD5EE30F9C9 /* SavePresetSheetView.swift in Sources */,
+				2686BEDFA9CCBB0DD780AD57 /* SettingsSheetView.swift in Sources */,
+				D7B4301C65997BBADF31F784 /* SharedWidgetSnapshot.swift in Sources */,
+				73B101DAB450FBCF958F5D7B /* SoundPreset.swift in Sources */,
+				7DF13F218CDEB751C93623F4 /* Subdivision.swift in Sources */,
+				7EA9642C1EEDF2BEE81A156B /* SubdivisionGlyphView.swift in Sources */,
+				BE94120C89B94203769057DF /* TapTempoCalculator.swift in Sources */,
+				DE972B9AFD2F15524A841684 /* TempoControlView.swift in Sources */,
+				8A81C98884F22D53DBC25003 /* TimeSignature.swift in Sources */,
+				7B83550301F2D28EAF0A36AA /* TimeSignatureGlyphView.swift in Sources */,
+				9860F619CD29566839D03A24 /* TopStatusBarView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3F591E796F2AEB9AD9682E3C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 877056F36588FEFEEC9DAA76 /* MinkonomeWidgets */;
+			targetProxy = 84AE228C791F060825A7011D /* PBXContainerItemProxy */;
+		};
+		4EDFBF03F535ACC7D5942A42 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB4DF406E94DE5527D08D85D /* Minkonome */;
+			targetProxy = A64C4D53F047FD8242825DA5 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A2BCC579C1537AC595DF5C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Minkonome/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome;
+				PRODUCT_NAME = Minkonome;
+				SDKROOT = iphoneos;
+				SUPPORTS_LIVE_ACTIVITIES = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		0FF75D5EBA6DD82513E4BC3B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = MHP2Y4R2F9;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		11884335BB86E1D300465F0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Minkonome.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Minkonome";
+			};
+			name = Release;
+		};
+		30D83656EF6C4558C1FCBABF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Minkonome/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome;
+				PRODUCT_NAME = Minkonome;
+				SDKROOT = iphoneos;
+				SUPPORTS_LIVE_ACTIVITIES = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		32C7C56226FE415C8A82B43C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = MHP2Y4R2F9;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		A8874FA9F367EE39E9263FAD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = MinkonomeWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome.widgets;
+				PRODUCT_NAME = MinkonomeWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C62574372669BD8A03058609 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Minkonome.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Minkonome";
+			};
+			name = Debug;
+		};
+		C86BBE45EB36A0FAD619C12E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				INFOPLIST_FILE = MinkonomeWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome.widgets;
+				PRODUCT_NAME = MinkonomeWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43D18214BB7DF73A97EB6CE7 /* Build configuration list for PBXNativeTarget "MinkonomeWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8874FA9F367EE39E9263FAD /* Debug */,
+				C86BBE45EB36A0FAD619C12E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		44D93A352A211526A0A06C67 /* Build configuration list for PBXNativeTarget "Minkonome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30D83656EF6C4558C1FCBABF /* Debug */,
+				0A2BCC579C1537AC595DF5C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9409CB7D745E57EA137B8CE8 /* Build configuration list for PBXProject "Minkonome" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0FF75D5EBA6DD82513E4BC3B /* Debug */,
+				32C7C56226FE415C8A82B43C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C791C29D554D71974FF5B64B /* Build configuration list for PBXNativeTarget "MinkonomeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C62574372669BD8A03058609 /* Debug */,
+				11884335BB86E1D300465F0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8313A65B068D93AC02CEA6FA /* Project object */;
+}
