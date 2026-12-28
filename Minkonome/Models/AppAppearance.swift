@@ -24,3 +24,14 @@ public enum AppAppearance: String, Codable, CaseIterable, Sendable, Identifiable
         }
     }
 }
+
+/// Modal sheets presented over the main metronome interface.
+public enum MetronomeSheet: String, Identifiable, Sendable {
+    case rhythm
+    case practice
+    case accents
+    case settings
+    case savePreset
+
+    public var id: String { rawValue }
+}

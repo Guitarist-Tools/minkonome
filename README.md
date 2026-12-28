@@ -1,6 +1,29 @@
-# Minkonome
+<p align="center">
+  <img src="Minkonome/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png" width="112" alt="Minkonome App Icon" />
+</p>
 
-Minimalist, sample-accurate native iOS (SwiftUI) and Android (Kotlin / Jetpack Compose) metronome repository.
+<h1 align="center">Minkonome</h1>
+
+<p align="center">
+  Minimalist, sample-accurate native iOS (SwiftUI) and Android (Kotlin / Jetpack Compose) metronome built in the <strong>Guitarist Tools</strong> family.
+</p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/screenshots/main-dark.png" width="210" alt="Main Metronome - Dark Mode" /><br /><sub><strong>Main (Dark)</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/main-light.png" width="210" alt="Main Metronome - Light Mode" /><br /><sub><strong>Main (Light)</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/presets.png" width="210" alt="Quick-Start Presets Drawer" /><br /><sub><strong>Presets</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/focus.png" width="210" alt="Immersive Focus Mode" /><br /><sub><strong>Focus Mode</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/rhythm.png" width="210" alt="Time Signatures and Subdivisions" /><br /><sub><strong>Rhythm &amp; Subdivisions</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/practice.png" width="210" alt="Practice Timer" /><br /><sub><strong>Practice Timer</strong></sub></td>
+    <td align="center"><img src="docs/screenshots/accents.png" width="210" alt="Custom Accents and Sounds" /><br /><sub><strong>Accents &amp; Sounds</strong></sub></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Features (iOS & Android)
 

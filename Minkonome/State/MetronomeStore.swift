@@ -32,6 +32,8 @@ public final class MetronomeStore {
     public private(set) var beatPulseCount = 0
     public private(set) var activePresetID: UUID?
     public var isFocusModePresented = false { didSet { syncIdleTimer() } }
+    public var activeSheet: MetronomeSheet?
+    public var isPresetsExpanded = false
 
     private let audioEngine: MetronomeAudioEngine
     private let persistence: PersistenceStore
@@ -252,9 +254,28 @@ public final class MetronomeStore {
         switch url.host {
         case "start":
             start()
+        case "stop":
+            stop()
         case "focus":
+            activeSheet = nil
             isFocusModePresented = true
             start()
+        case "home":
+            isFocusModePresented = false
+            activeSheet = nil
+            isPresetsExpanded = false
+        case "presets":
+            isFocusModePresented = false
+            activeSheet = nil
+            isPresetsExpanded = true
+        case "rhythm", "practice", "accents", "settings":
+            isFocusModePresented = false
+            isPresetsExpanded = false
+            activeSheet = url.host.flatMap(MetronomeSheet.init(rawValue:))
+        case "dark":
+            appearance = .dark
+        case "light":
+            appearance = .light
         case "preset":
             let idString = url.pathComponents.dropFirst().first
             if let idString, let uuid = UUID(uuidString: idString),

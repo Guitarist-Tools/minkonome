@@ -5,9 +5,6 @@ public struct MainMetronomeView: View {
     @Bindable public var store: MetronomeStore
     @Environment(\.colorScheme) private var colorScheme
 
-    @State private var isPresetsExpanded = false
-    @State private var activeSheet: MetronomeSheet?
-
     public init(store: MetronomeStore) {
         self.store = store
     }
@@ -18,14 +15,14 @@ public struct MainMetronomeView: View {
             palette.background.ignoresSafeArea()
 
             VStack(spacing: 0) {
-                if !isPresetsExpanded {
+                if !store.isPresetsExpanded {
                     TopStatusBarView(
                         todayLabel: store.todayPracticeLabel,
                         activeSessionLabel: store.isPlaying ? store.sessionClockLabel : nil,
                         isLimitActive: store.practiceTimer.endBehavior.shouldStopAtLimit,
-                        onOpenPractice: { activeSheet = .practice },
+                        onOpenPractice: { store.activeSheet = .practice },
                         onOpenFocusMode: { store.isFocusModePresented = true },
-                        onOpenSettings: { activeSheet = .settings }
+                        onOpenSettings: { store.activeSheet = .settings }
                     )
 
                     Spacer(minLength: 8)
@@ -37,13 +34,13 @@ public struct MainMetronomeView: View {
                     accents: store.accents,
                     activeBeatIndex: store.activeBeatIndex,
                     styleConfig: store.styleConfig,
-                    isCompact: isPresetsExpanded,
+                    isCompact: store.isPresetsExpanded,
                     onTapBeat: { store.cycleBeatAccent(at: $0) },
-                    onTapEdit: { activeSheet = .accents }
+                    onTapEdit: { store.activeSheet = .accents }
                 )
-                .padding(.top, isPresetsExpanded ? 16 : 0)
+                .padding(.top, store.isPresetsExpanded ? 16 : 0)
 
-                if isPresetsExpanded {
+                if store.isPresetsExpanded {
                     Text("\(store.bpm)")
                         .font(.system(size: 32, weight: .regular, design: .rounded).monospacedDigit())
                         .foregroundStyle(palette.primaryText)
@@ -62,32 +59,32 @@ public struct MainMetronomeView: View {
                 HalftoneStartButtonView(
                     isPlaying: store.isPlaying,
                     beatPulseCount: store.beatPulseCount,
-                    isCompact: isPresetsExpanded,
+                    isCompact: store.isPresetsExpanded,
                     onToggle: { store.togglePlayback() }
                 )
 
                 presetsToggleBar(palette: palette)
 
-                if isPresetsExpanded {
+                if store.isPresetsExpanded {
                     PresetsDrawerView(
                         presets: store.presets,
                         activePresetID: store.activePresetID,
                         onSelectPreset: { store.applyPreset($0) },
-                        onAddPreset: { activeSheet = .savePreset },
+                        onAddPreset: { store.activeSheet = .savePreset },
                         onDeletePreset: { store.deletePreset(id: $0) }
                     )
                     .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
             }
         }
-        .sheet(item: $activeSheet) { sheet in
+        .sheet(item: $store.activeSheet) { sheet in
             sheetDestination(for: sheet)
         }
     }
 
     private func rhythmShortcutRow(palette: MinkonomePalette) -> some View {
         Button {
-            activeSheet = .rhythm
+            store.activeSheet = .rhythm
         } label: {
             HStack(spacing: 56) {
                 TimeSignatureGlyphView(
@@ -112,13 +109,13 @@ public struct MainMetronomeView: View {
     private func presetsToggleBar(palette: MinkonomePalette) -> some View {
         Button {
             withAnimation(.spring(response: 0.38, dampingFraction: 0.86)) {
-                isPresetsExpanded.toggle()
+                store.isPresetsExpanded.toggle()
             }
         } label: {
             HStack(spacing: 6) {
-                Image(systemName: isPresetsExpanded ? "chevron.down" : "chevron.up")
+                Image(systemName: store.isPresetsExpanded ? "chevron.down" : "chevron.up")
                     .font(.system(size: 11, weight: .semibold))
-                Text(isPresetsExpanded ? "Hide" : "Presets")
+                Text(store.isPresetsExpanded ? "Hide" : "Presets")
                     .font(.system(size: 13, weight: .medium))
             }
             .foregroundStyle(palette.secondaryText)
@@ -127,7 +124,7 @@ public struct MainMetronomeView: View {
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .accessibilityLabel(isPresetsExpanded ? "Hide presets" : "Show presets")
+        .accessibilityLabel(store.isPresetsExpanded ? "Hide presets" : "Show presets")
     }
 
     @ViewBuilder
@@ -145,14 +142,4 @@ public struct MainMetronomeView: View {
             SavePresetSheetView(store: store)
         }
     }
-}
-
-private enum MetronomeSheet: String, Identifiable {
-    case rhythm
-    case practice
-    case accents
-    case settings
-    case savePreset
-
-    var id: String { rawValue }
 }
