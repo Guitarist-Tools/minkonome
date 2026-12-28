@@ -49,6 +49,7 @@
 		9C39AFFC88CE634EE9BB7A6E /* PendulumPulseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B1B74010997A84929CD3DB5 /* PendulumPulseView.swift */; };
 		9CF9108B134742DA300245C0 /* MetronomePreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FC4193E5D6C6A53E5716961 /* MetronomePreset.swift */; };
 		9DAE5F4B3B534951EA8348D9 /* SharedWidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A651C0A80EE2DAEF688E5C88 /* SharedWidgetSnapshot.swift */; };
+		A2CB88EF7BC2812412ADA1F4 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EACBE63D87F7C41AA01FEDAC /* PrivacyInfo.xcprivacy */; };
 		A776DFCF3366273C2867A74A /* MinkonomePalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 444C590383937947EF66FDDC /* MinkonomePalette.swift */; };
 		AE5CD36AE056AE744ED42FF0 /* PracticeActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85CBAA9655EF22BCEDCD1E80 /* PracticeActivityAttributes.swift */; };
 		B5CE52EB6F6C07A1CD10A11D /* PresetsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B4CB6BB5E47BC0C90A7CAE /* PresetsWidget.swift */; };
@@ -56,6 +57,7 @@
 		BF6F7023FEECD3F1254BC0F1 /* ClickSoundSynthesizerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5526E03BA2E35F40713AD824 /* ClickSoundSynthesizerTests.swift */; };
 		C0F1DF9A77FE76D0B57C4E6E /* BrandMarkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A0D71F1C09788467833AC9 /* BrandMarkView.swift */; };
 		C295B1D28275CE783ED703BD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B90BC4DD850FD0990A181874 /* Assets.xcassets */; };
+		C8C7B73D24A947335F290537 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6F8707406EEF79DCCC4A42CA /* PrivacyInfo.xcprivacy */; };
 		C97842F4A1D123D5C8ED6090 /* BeatBarsRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3C8502CC1960D3D8E0F41A /* BeatBarsRowView.swift */; };
 		CC36FE95F2BFECD5EE30F9C9 /* SavePresetSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7944742CF9AE8EF0AFA72940 /* SavePresetSheetView.swift */; };
 		CD9DCC94BF0466AA9B7CF8E1 /* HalftoneMatrixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA3447158777EC79B6D1CE22 /* HalftoneMatrixView.swift */; };
@@ -131,6 +133,7 @@
 		678D16348C87725AF8DCB5EF /* MainMetronomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMetronomeView.swift; sourceTree = "<group>"; };
 		686B2FEAC0E91C73E07176DA /* TimeSignature.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeSignature.swift; sourceTree = "<group>"; };
 		6B1B74010997A84929CD3DB5 /* PendulumPulseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PendulumPulseView.swift; sourceTree = "<group>"; };
+		6F8707406EEF79DCCC4A42CA /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		782E91B1C88DC158668869F4 /* PresetsDrawerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetsDrawerView.swift; sourceTree = "<group>"; };
 		7944742CF9AE8EF0AFA72940 /* SavePresetSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavePresetSheetView.swift; sourceTree = "<group>"; };
 		7D4A4967C07986F4E44AC2B3 /* QuickStartWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickStartWidget.swift; sourceTree = "<group>"; };
@@ -154,6 +157,7 @@
 		DF49B9A6926C26EAAFF57BEF /* HalftoneStartButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HalftoneStartButtonView.swift; sourceTree = "<group>"; };
 		E8CF007A60B55AB82BEEA504 /* PracticeStatsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeStatsTests.swift; sourceTree = "<group>"; };
 		E9D21FDA3AB1B75127797DC5 /* TimeSignatureGlyphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeSignatureGlyphView.swift; sourceTree = "<group>"; };
+		EACBE63D87F7C41AA01FEDAC /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		EB0D230724339F6BFF62DC4F /* PracticeSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeSheetView.swift; sourceTree = "<group>"; };
 		ECF3E43F2BA24B7D51CBD774 /* AccentColorToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccentColorToken.swift; sourceTree = "<group>"; };
 		EEC9F3BE8E4A3151E9679FE6 /* TapTempoCalculatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TapTempoCalculatorTests.swift; sourceTree = "<group>"; };
@@ -177,6 +181,7 @@
 			isa = PBXGroup;
 			children = (
 				B90BC4DD850FD0990A181874 /* Assets.xcassets */,
+				EACBE63D87F7C41AA01FEDAC /* PrivacyInfo.xcprivacy */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -329,6 +334,7 @@
 				029E12FC150BC84351974D83 /* MinkonomeWidgetsBundle.swift */,
 				32A55342C9B629F77FCC99C1 /* PracticeLiveActivity.swift */,
 				A7B4CB6BB5E47BC0C90A7CAE /* PresetsWidget.swift */,
+				6F8707406EEF79DCCC4A42CA /* PrivacyInfo.xcprivacy */,
 				7D4A4967C07986F4E44AC2B3 /* QuickStartWidget.swift */,
 				5F63DAE6A0974AB2F59429B8 /* WeeklyPracticeWidget.swift */,
 			);
@@ -358,6 +364,7 @@
 			buildConfigurationList = 43D18214BB7DF73A97EB6CE7 /* Build configuration list for PBXNativeTarget "MinkonomeWidgets" */;
 			buildPhases = (
 				7DC957A5345D271C849302E5 /* Sources */,
+				406D4E3FA54A47F82CE9F3AE /* Resources */,
 			);
 			buildRules = (
 			);
@@ -453,11 +460,20 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		406D4E3FA54A47F82CE9F3AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8C7B73D24A947335F290537 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		69C3C0F2F2BC7F5A703DE6B9 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				C295B1D28275CE783ED703BD /* Assets.xcassets in Resources */,
+				A2CB88EF7BC2812412ADA1F4 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -567,6 +583,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Minkonome/Minkonome.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_FILE = Minkonome/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -575,6 +592,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome;
 				PRODUCT_NAME = Minkonome;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				SUPPORTS_LIVE_ACTIVITIES = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -671,6 +689,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Minkonome/Minkonome.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_FILE = Minkonome/Resources/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -679,6 +698,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome;
 				PRODUCT_NAME = Minkonome;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				SUPPORTS_LIVE_ACTIVITIES = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -751,6 +771,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MinkonomeWidgets/MinkonomeWidgets.entitlements;
 				INFOPLIST_FILE = MinkonomeWidgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -759,6 +780,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome.widgets;
 				PRODUCT_NAME = MinkonomeWidgets;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -786,6 +808,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = MinkonomeWidgets/MinkonomeWidgets.entitlements;
 				INFOPLIST_FILE = MinkonomeWidgets/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -794,6 +817,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.mgechev.minkonome.widgets;
 				PRODUCT_NAME = MinkonomeWidgets;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
