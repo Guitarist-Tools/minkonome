@@ -79,6 +79,7 @@ public struct MainMetronomeView: View {
         }
         .sheet(item: $store.activeSheet) { sheet in
             sheetDestination(for: sheet)
+                .preferredColorScheme(store.appearance.preferredColorScheme)
         }
     }
 
