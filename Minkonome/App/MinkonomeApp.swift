@@ -36,6 +36,7 @@ public struct MinkonomeApp: App {
         case "practice": store.activeSheet = .practice
         case "accents": store.activeSheet = .accents
         case "settings": store.activeSheet = .settings
+        case "about": store.activeSheet = .about
         case "presets": store.isPresetsExpanded = true
         case "focus":
             store.isFocusModePresented = true

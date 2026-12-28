@@ -72,6 +72,7 @@
 		E8DC13AEBF32F50F39364F41 /* HalftoneStartButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF49B9A6926C26EAAFF57BEF /* HalftoneStartButtonView.swift */; };
 		F18B0790DCD9306295B4CEE3 /* MetronomeAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = B38E437E939E8499D050EFB6 /* MetronomeAudioEngine.swift */; };
 		FA08D5518B6F1CE348599C41 /* PracticeLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32A55342C9B629F77FCC99C1 /* PracticeLiveActivity.swift */; };
+		FDB0D1F03F6C32FB851CBD68 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D02BA7C38A66C72FD1D100DD /* AboutView.swift */; };
 		FF4DE12CE0E50A12F7215154 /* MetronomeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CD6888DB9C0DC142FFC830 /* MetronomeStore.swift */; };
 /* End PBXBuildFile section */
 
@@ -153,6 +154,7 @@
 		C93FE2F8881DF5BE2B2F7E90 /* Minkonome.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Minkonome.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA3447158777EC79B6D1CE22 /* HalftoneMatrixView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HalftoneMatrixView.swift; sourceTree = "<group>"; };
 		CA7A3275BDE2D486400B1DA7 /* HapticsFeedback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticsFeedback.swift; sourceTree = "<group>"; };
+		D02BA7C38A66C72FD1D100DD /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
 		D05BDEFFC40C85F8323E59C6 /* MiniAccentBarsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiniAccentBarsView.swift; sourceTree = "<group>"; };
 		DF49B9A6926C26EAAFF57BEF /* HalftoneStartButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HalftoneStartButtonView.swift; sourceTree = "<group>"; };
 		E8CF007A60B55AB82BEEA504 /* PracticeStatsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PracticeStatsTests.swift; sourceTree = "<group>"; };
@@ -319,6 +321,7 @@
 		C9CF76BF5E2FBA9BE0A15A9D /* Sheets */ = {
 			isa = PBXGroup;
 			children = (
+				D02BA7C38A66C72FD1D100DD /* AboutView.swift */,
 				1CC0A89D28B249534F0B0E44 /* AccentsSheetView.swift */,
 				EB0D230724339F6BFF62DC4F /* PracticeSheetView.swift */,
 				5726AE901E1A9BD5696423CF /* RhythmSheetView.swift */,
@@ -519,6 +522,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FDB0D1F03F6C32FB851CBD68 /* AboutView.swift in Sources */,
 				0A457A1DF1D4DCD77208F126 /* AccentColorToken.swift in Sources */,
 				E875720D1A2DEE17D586A5D9 /* AccentLevel.swift in Sources */,
 				577C040CE6F92AC417F485F9 /* AccentStyleConfig.swift in Sources */,

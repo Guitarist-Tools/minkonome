@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.KeyboardArrowRight
 import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material.icons.outlined.BrightnessAuto
 import androidx.compose.material.icons.outlined.DarkMode
@@ -32,6 +33,10 @@ import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -53,6 +58,8 @@ fun SettingsBottomSheet(
     onDismiss: () -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    var showingAbout by remember { mutableStateOf(false) }
+
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
@@ -66,29 +73,58 @@ fun SettingsBottomSheet(
                 .padding(horizontal = 20.dp, vertical = 16.dp),
             verticalArrangement = Arrangement.spacedBy(20.dp),
         ) {
-            SheetHeader(title = "Settings", palette = palette, onDismiss = onDismiss)
-            WeeklyPracticeCard(state = state, palette = palette)
-            AppearanceSection(
-                selected = state.appearance,
-                palette = palette,
-                onSelect = viewModel::setAppearance,
-            )
-            PlaybackTogglesSection(state = state, viewModel = viewModel, palette = palette)
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(top = 6.dp, bottom = 14.dp),
-                horizontalArrangement = Arrangement.Center,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                BrandMark(size = 16.dp, color = palette.secondaryText)
-                Text(
-                    text = "  Minkonome · Pure Pulse Metronome",
-                    color = palette.secondaryText,
-                    fontSize = 13.sp,
-                    fontWeight = FontWeight.Medium,
+            if (showingAbout) {
+                AboutContent(
+                    palette = palette,
+                    onBack = { showingAbout = false },
+                    onDismiss = onDismiss,
                 )
+            } else {
+                SheetHeader(title = "Settings", palette = palette, onDismiss = onDismiss)
+                WeeklyPracticeCard(state = state, palette = palette)
+                AppearanceSection(
+                    selected = state.appearance,
+                    palette = palette,
+                    onSelect = viewModel::setAppearance,
+                )
+                PlaybackTogglesSection(state = state, viewModel = viewModel, palette = palette)
+                AboutEntrySection(palette = palette, onOpenAbout = { showingAbout = true })
+                Spacer(modifier = Modifier.height(12.dp))
             }
+        }
+    }
+}
+
+@Composable
+private fun AboutEntrySection(
+    palette: MinkonomePalette,
+    onOpenAbout: () -> Unit,
+) {
+    val shape = RoundedCornerShape(18.dp)
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        SheetSectionLabel("ABOUT", palette)
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(shape)
+                .background(palette.cardBackground)
+                .border(1.dp, palette.hairlineBorder, shape)
+                .clickable(onClick = onOpenAbout)
+                .padding(horizontal = 16.dp, vertical = 14.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            BrandMark(size = 18.dp, color = palette.primaryText)
+            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Text("About Minkonome", color = palette.primaryText, fontSize = 15.sp, fontWeight = FontWeight.Medium)
+                Text("Open source · GitHub & Guitarist Tools", color = palette.secondaryText, fontSize = 12.sp)
+            }
+            Icon(
+                imageVector = Icons.AutoMirrored.Outlined.KeyboardArrowRight,
+                contentDescription = null,
+                tint = palette.tertiaryText,
+                modifier = Modifier.size(18.dp),
+            )
         }
     }
 }

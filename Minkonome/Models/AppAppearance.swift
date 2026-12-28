@@ -31,6 +31,7 @@ public enum MetronomeSheet: String, Identifiable, Sendable {
     case practice
     case accents
     case settings
+    case about
     case savePreset
 
     public var id: String { rawValue }

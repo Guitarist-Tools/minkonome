@@ -138,6 +138,19 @@ public struct MainMetronomeView: View {
             AccentsSheetView(store: store)
         case .settings:
             SettingsSheetView(store: store)
+        case .about:
+            NavigationStack {
+                AboutView()
+                    .toolbar {
+                        ToolbarItem(placement: .topBarTrailing) {
+                            sheetCloseButton(palette: MinkonomePalette(scheme: colorScheme)) {
+                                store.activeSheet = nil
+                            }
+                        }
+                    }
+            }
+            .presentationDetents([.large])
+            .presentationDragIndicator(.visible)
         case .savePreset:
             SavePresetSheetView(store: store)
         }

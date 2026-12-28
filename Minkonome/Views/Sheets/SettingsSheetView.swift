@@ -18,7 +18,7 @@ public struct SettingsSheetView: View {
                     weeklyPracticeCard(palette: palette)
                     appearanceSection(palette: palette)
                     feedbackSection(palette: palette)
-                    aboutFooter(palette: palette)
+                    aboutSection(palette: palette)
                 }
                 .padding(.horizontal, 20)
                 .padding(.top, 8)
@@ -166,15 +166,41 @@ public struct SettingsSheetView: View {
         }
     }
 
-    private func aboutFooter(palette: MinkonomePalette) -> some View {
-        HStack(spacing: 10) {
-            BrandMarkView(size: 18, color: palette.secondaryText)
-            Text("Minkonome · Pure Pulse Metronome")
-                .font(.system(size: 13, weight: .medium))
+    private func aboutSection(palette: MinkonomePalette) -> some View {
+        VStack(alignment: .leading, spacing: 10) {
+            Text("ABOUT")
+                .font(.system(size: 12, weight: .semibold))
+                .tracking(0.8)
                 .foregroundStyle(palette.secondaryText)
+
+            NavigationLink {
+                AboutView()
+            } label: {
+                HStack(spacing: 12) {
+                    BrandMarkView(size: 18, color: palette.primaryText)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("About Minkonome")
+                            .font(.system(size: 15, weight: .medium))
+                            .foregroundStyle(palette.primaryText)
+                        Text("Open source · GitHub & Guitarist Tools")
+                            .font(.system(size: 12, weight: .regular))
+                            .foregroundStyle(palette.secondaryText)
+                    }
+                    Spacer()
+                    Image(systemName: "chevron.right")
+                        .font(.system(size: 13, weight: .semibold))
+                        .foregroundStyle(palette.tertiaryText)
+                }
+                .padding(.horizontal, 16)
+                .padding(.vertical, 14)
+                .background(palette.cardBackground, in: RoundedRectangle(cornerRadius: 18, style: .continuous))
+                .overlay(
+                    RoundedRectangle(cornerRadius: 18, style: .continuous)
+                        .stroke(palette.hairlineBorder, lineWidth: 1)
+                )
+            }
+            .buttonStyle(.plain)
         }
-        .frame(maxWidth: .infinity)
-        .padding(.top, 8)
     }
 
     private func appearanceIcon(for option: AppAppearance) -> String {
