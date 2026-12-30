@@ -8,6 +8,10 @@ on:
       version:
         description: "Marketing version (e.g. 1.0.1)"
         required: true
+      whats_new:
+        description: "Release notes / What's New text"
+        required: false
+        default: "Bug fixes and improvements."
       submit_for_review:
         description: "Automatically submit iOS version to App Store Review"
         type: boolean
@@ -28,10 +32,13 @@ permissions:
 jobs:
   publish-ios:
     name: Build & Publish iOS to App Store Connect
-    runs-on: macos-15
+    runs-on: macos-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
 
       - name: Determine version and build number
         id: meta
@@ -108,7 +115,7 @@ jobs:
           APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
           APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
           APP_STORE_CONNECT_KEY_PATH: ${{ runner.temp }}/asc/AuthKey.p8
-          RELEASE_NOTES: ${{ github.event.release.body }}
+          RELEASE_NOTES: ${{ github.event.release.body || inputs.whats_new }}
         run: |
           SUBMIT_FLAG=""
           if [ "${{ github.event_name }}" != "workflow_dispatch" ] || [ "${{ inputs.submit_for_review }}" = "true" ]; then
@@ -193,7 +200,7 @@ jobs:
         if: steps.signing.outputs.signed == 'true'
         env:
           GOOGLE_PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON }}
-          RELEASE_NOTES: ${{ github.event.release.body }}
+          RELEASE_NOTES: ${{ github.event.release.body || inputs.whats_new }}
         run: |
           if [ -z "$GOOGLE_PLAY_SERVICE_ACCOUNT_JSON" ]; then
             echo "GOOGLE_PLAY_SERVICE_ACCOUNT_JSON not set; skipping Google Play upload."
