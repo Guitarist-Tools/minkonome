@@ -175,10 +175,19 @@ def update_app_metadata(client: AscClient, app_id: str, version_id: str, whats_n
         {"data": {"type": "apps", "id": app_id, "attributes": {"contentRightsDeclaration": "DOES_NOT_USE_THIRD_PARTY_CONTENT"}}},
     )
 
-    # 2. AppInfo categories & localization (subtitle + privacy URL)
+    # 2. AppInfo categories & localization (subtitle + privacy URL) - only patch editable appInfo
+    editable_info_states = {"PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED"}
     infos = client.request("GET", f"/v1/apps/{app_id}/appInfos").get("data", [])
-    if infos:
-        info_id = infos[0]["id"]
+    editable_info = next(
+        (
+            info
+            for info in infos
+            if (info["attributes"].get("appStoreState") or info["attributes"].get("state")) in editable_info_states
+        ),
+        None,
+    )
+    if editable_info:
+        info_id = editable_info["id"]
         client.request(
             "PATCH",
             f"/v1/appInfos/{info_id}",
